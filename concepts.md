@@ -31,6 +31,28 @@ Separating the duty is something very important if you manage to build solid and
 
 The Extraction and loading address the same kind of assets : a Data Source so they are managed in the same object in pipelite. This object can of course manage read and write depending on the configuration it is called during the extraction (read) or the loading (write). 
 
-*Note: the pipelite code separate the datasources wrappers and classes and the transformers. A Python developer just have to create a new class and inherit from the datasource/transformer parent to create a new customized asset ... if needed.*
+Notes: 
+* The pipelite code separate the datasources wrappers and classes and the transformers. A Python developer just have to create a new class and inherit from the datasource/transformer parent to create a new customized asset ... if needed.*
+* Another important point: between the layers (E, T and L), the data are stored in a specific format (managed byt the etlDataset class) so as to enable flexibility. By default this format is a Pandas DataFrame (totally encapsulated into the etlDataset class), but could also be extended to other datasets storage capabilities.
 
+## The configuration file
+The [configuration file](configfile.md) is the heart of pipelite. Its purpose is to describe the Data pipeline. So all the Data sources in input (extractors), all the transformations needed (Transformers) and of course all the data sources in outputs (loaders) must be listed, specified and configured in this simple file.  
 
+*Note: The format of this file is JSON*
+
+Added to the pipeline configuration it's also possible to configure several global behaviors of the flow (like the way you need to log each steps of the flow, etc.)
+
+## The Data Sources
+As explained above the Data sources represents the connection to the real Data sources (like files, Databases or any other applications). 
+So they have several characteristics:
+* It's possible to extend a Data Source (by inheritage in Python), or create easily a new Data Source. This needs to code in Python of course but pipelite makes that quite easy.
+* You must configure a Data Source (by using the configuration file)
+* A Data Source can be available in Read, Write or Read and Write mode
+* They have one dataset in input (if writing) and/or one dataset in outpout (in reading)
+
+## The Transformers
+The transformers can take one or several datasets in input make some different transformations to provides new (transformed) dataset(s) in outpout.
+They also have several characteristics:
+* It's possible to extend a Transformer (by inheritage in Python), or create easily a new customized Transformer. This needs to code in Python of course but pipelite makes that quite easy.
+* They can have many datasets in input and/or output
+* You must configure a Transformer (by using the configuration file)
