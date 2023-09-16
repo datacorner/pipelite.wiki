@@ -1,3 +1,3 @@
-* [Home](Home.md)
-* [Main concepts](concepts.md)
-* [Configuration file](configfile.md)
+* [Home](Home)
+* [Main concepts](concepts)
+* [Configuration file](configfile)
