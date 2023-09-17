@@ -1,3 +1,4 @@
+![](img/logo_transp.png)
 # The pipelite Project
 The purpose of this solution is to build and execute Data Pipelines. Nothing new under the sun of course, however it aims to make this task very easy and by just using some configuration to build those data pipelines. in other words by using pipelite you can create quite powerful data intergation stuff without typing any lines of code !  
 
