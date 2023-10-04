@@ -38,7 +38,7 @@ is configured like this:
     } ],
     "loaders" : [ {
         "name": "S2",
-        "classname": "datasources.csvFileDS",
+        "classname": "pipelite.datasources.csvFileDS",
         "parameters": {
             "separator": ",",
             "filename": "test-xes.csv",
@@ -49,7 +49,7 @@ is configured like this:
     "transformers":  [
     { 
         "name": "T",
-        "classname": "transformers.doNothingTR",
+        "classname": "pipelite.transformers.doNothingTR",
         "inputs" : [ "S1" ],
         "outputs" : [ "S2" ]
     } ],
@@ -119,13 +119,13 @@ This is the {transformers} configuration needed:
 ```
 "transformers":  [ { 
         "name": "T1",
-        "classname": "transformers.concatTR",
+        "classname": "pipelite.transformers.concatTR",
         "inputs" : [ "I1", "I2" ],
         "outputs" : [ "TO1" ]
     },
     { 
         "name": "T2",
-        "classname": "transformers.lookupTR",
+        "classname": "pipelite.transformers.lookupTR",
         "inputs" : [ "TO1", "I3" ],
         "outputs" : [ "T02" ],
         "parameters" : {
@@ -138,6 +138,6 @@ This is the {transformers} configuration needed:
     },
     { 
         "name": "T3",
-        "classname": "transformers.doNothingTR"
+        "classname": "pipelite.transformers.doNothingTR"
     } ]
 ```

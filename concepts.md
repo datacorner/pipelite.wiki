@@ -32,7 +32,7 @@ Separating the duty is something very important if you manage to build solid and
 The Extraction and loading address the same kind of assets : a Data Source so they are managed in the same object in pipelite. This object can of course manage read and write depending on the configuration it is called during the extraction (read) or the loading (write). 
 
 Notes: 
-* The pipelite code separate the datasources wrappers and classes and the transformers. A Python developer just have to create a new class and inherit from the datasource/transformer parent to create a new customized asset ... if needed.*
+* The pipelite code separate the datasources wrappers and classes and the pipelite.transformers. A Python developer just have to create a new class and inherit from the datasource/transformer parent to create a new customized asset ... if needed.*
 * Another important point: between the layers (E, T and L), the data are stored in a specific format (managed byt the etlDataset class) so as to enable flexibility. By default this format is a Pandas DataFrame (totally encapsulated into the etlDataset class), but could also be extended to other datasets storage capabilities.
 
 ## The configuration file
