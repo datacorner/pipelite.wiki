@@ -28,7 +28,7 @@ graph TD;
 ```
 ### Pipeline rules in pipelite
 Pipelite leverages the data pipeline function we just saw in introduction. That said, to perform a data pipeline these are some rules to keep in mind when configuring the Data Pipeline with pipelite:
-* Each Extractor, Loader and Transformer must have a unique name (in the configuration file).
+* Each Extractor, Loader and Transformer must have a unique id (in the configuration file).
 * Each ETL Object (Extractor, Loader and Transformer) has a specific configuration schema the use must respect (JSON validation)
 * An Extractor has only one output
 * A Loader has only one input
