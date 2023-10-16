@@ -14,10 +14,11 @@ The way this solution is built is also totally extensible and enables all develo
 ✅  SAP Read Table via SAP RFC (Read Only)  
 
 🚀 And provides those transformers  
-✅ change the Data Sources names (input/output) !  
+✅ Pass Through (Ex. just to change the Data Sources names IN-OUT)
 ✅ Concat 2 Data sources  
 ✅ Lookup with 2 data sources  
 ✅ Substring from a column  
 ✅ Changing column names  
+✅ Managing column transformation (by using Jinja)
 
 **But, I just told you ... this is the beggining and pipelite is designed to be extensible ... so if you want to collaborate by creating new connectors and/or transformers, just join the community ;-)**

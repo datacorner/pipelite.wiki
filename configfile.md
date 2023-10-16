@@ -138,6 +138,7 @@ This is the {transformers} configuration needed:
     },
     { 
         "id": "T3",
-        "classname": "pipelite.transformers.doNothingTR"
+        "classname": "pipelite.transformers.passthroughTR"
     } ]
 ```
+
