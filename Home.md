@@ -7,9 +7,9 @@ The purpose of this solution is to build and execute Data Pipelines. Nothing new
 The way this solution is built is also totally extensible and enables all developers to extend its capabilities by addin new Data connectors and/or data pipelite.transformers.
 
 🚀 Currently this solution provides data access and load from these data sources :  
-✅  [External file (csv)](csvFileDS)
-✅  External Excel Spreadsheet (xls, xlsx, xlsm, xlsb, odf, ods and odt) (read only)
-✅  [External XES File (read only)](xesFileDS)
+✅  [External file (csv)](csvFileDS)  
+✅  External Excel Spreadsheet (xls, xlsx, xlsm, xlsb, odf, ods and odt) (read only)  
+✅  [External XES File (read only)](xesFileDS)  
 ✅  ODBC Data Sources (checked with SQL Server, SQLite) by using an configurable SQL query (Read Only)  
 ✅  SAP Read Table via SAP RFC (Read Only)  
 
