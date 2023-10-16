@@ -8,7 +8,7 @@ The way this solution is built is also totally extensible and enables all develo
 
 🚀 Currently this solution provides data access and load from these data sources :  
 ✅  [External file (csv)](csvFileDS)  
-✅  External Excel Spreadsheet (xls, xlsx, xlsm, xlsb, odf, ods and odt) (read only)  
+✅  [External Excel Spreadsheet (xls, xlsx, xlsm, xlsb, odf, ods and odt) (read only)](excelFileDS) 
 ✅  [External XES File (read only)](xesFileDS)  
 ✅  ODBC Data Sources (checked with SQL Server, SQLite) by using an configurable SQL query (Read Only)  
 ✅  SAP Read Table via SAP RFC (Read Only)  
