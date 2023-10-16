@@ -15,7 +15,7 @@ Configuration example:
     "classname": "datasources.excelFileDS",
     "parameters": {
         "sheet": "sheet1",
-        "filename": "test.xes",
+        "filename": "test.xlsx",
         "path": "tests/data/"
     }   
     ... ] ...
