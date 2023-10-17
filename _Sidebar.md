@@ -8,3 +8,11 @@
   * [XES File](xesFileDS)
   * [Excel File](excelFileDS)  
   * [ODBC](odbcDS)
+* Supported Transformations
+  * Concat Data Sources
+  * SubString
+  * Column Transformation
+  * Lookup
+  * Pass Through
+  * Rename Column Name
+* Extending pipelite
