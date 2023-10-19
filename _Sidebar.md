@@ -16,3 +16,7 @@
   * Pass Through
   * Rename Column Name
 * Extending pipelite
+  * how to
+  * Adding new Data sources
+  * Adding new Transformers
+  * Adding new Pipelines
