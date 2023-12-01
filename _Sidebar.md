@@ -8,6 +8,8 @@
   * [XES File](xesFileDS)
   * [Excel File](excelFileDS)  
   * [ODBC](odbcDS)
+  * [SAP](sapDS)  
+  * [ABBYY Timeline](piDS)
 * Supported Transformations
   * Concat Data Sources
   * SubString
