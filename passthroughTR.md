@@ -1,5 +1,5 @@
 # passthroughTR Transformer
-# Purpose
+## Purpose
 This transformer does ... nothing. However it couls be used when it's needed to change the Dataset name (id) or when no transformation is needed between one or several extraction and one or more loadings. 
 
 It works in a very simple way:
