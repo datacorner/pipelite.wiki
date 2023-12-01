@@ -10,9 +10,9 @@ The way this solution is built is also totally extensible and enables all develo
 ✅  [External file (csv)](csvFileDS)  
 ✅  [External Excel Spreadsheet (xls, xlsx, xlsm, xlsb, odf, ods and odt) (read only)](excelFileDS) 
 ✅  [External XES File (read only)](xesFileDS)  
-✅  [ODBC Data Sources (checked with SQL Server, SQLite) by using an configurable SQL query (Read Only)](odbcDS) 
-✅  SAP Read Table via SAP RFC (Read Only)   
-✅  ABBYY Timeline PI (write only in Repository)  
+✅  [ODBC Data Sources (checked with SQL Server, SQLite) by using an configurable SQL query (Read Only)](odbcDS)  
+✅  [SAP Read Table via SAP RFC (Read Only)](sapDS)  
+✅  [ABBYY Timeline PI(write only in Repository)](piDS)  
 
 🚀 And provides those transformers  
 ✅ Pass Through (Ex. just to change the Data Sources names IN-OUT)

@@ -2,9 +2,8 @@
 ## Purpose
 The aim of this Data Source is to gather data from an ODBC Database (like SQL Server, SQLite, Oracle, etc.). 
 
-**Note: This Data source is currently only on Read Only**.
-
 **Please note that this Data Source is readonly (only for extractors)**
+
 There are two ways to use a query by putting the query directly into the configuration file or by using a separate file:
 ## Configuration by using the SQL directly in the configuration file
 The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters inclues the following parameters:

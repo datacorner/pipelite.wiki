@@ -1,8 +1,8 @@
 # Using the csvFileDS Data Source
 ## Purpose
 The aim of this Data Source is to read or write into a CSV file.
-## Configuration
-The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters inclues the following parameters:
+## Pipelite Configuration
+The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters includes the following parameters:
 * **separator**: By default that's the comma (,) but the column separator can be changed here
 * **filename**: file name (without path)
 * **path** : path of the file to read and/or write
