@@ -11,11 +11,11 @@
   * [SAP](sapDS)  
   * [ABBYY Timeline](piDS)
 * Supported Transformations
+  * [Pass Through](passthroughTR)
   * Concat Data Sources
   * SubString
   * Column Transformation
   * Lookup
-  * Pass Through
   * Rename Column Name
 * Extending pipelite
   * how to
