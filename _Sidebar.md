@@ -1,16 +1,16 @@
 * [Home](Home)
 * [Main concepts](concepts)
 * [Installation](install)
-* [Configuration file](configfile)
-* [Execute](run)
-* Supported Data Sources
+* [Configuration](configfile)
+* [Running](run)
+* **Supported Data Sources**
   * [CSV File](csvFileDS)
   * [XES File](xesFileDS)
   * [Excel File](excelFileDS)  
   * [ODBC](odbcDS)
   * [SAP](sapDS)  
   * [ABBYY Timeline](piDS)
-* Supported Transformations
+* **Supported Transformations**
   * [Pass Through](passthroughTR)
   * [Dataset Profiling](profileTR)
   * Concat Data Sources
@@ -18,7 +18,7 @@
   * Column Transformation
   * Lookup
   * Rename Column Name
-* Extending pipelite
+* **Extending pipelite**
   * how to
   * Adding new Data sources
   * Adding new Transformers
