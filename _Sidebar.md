@@ -12,6 +12,7 @@
   * [ABBYY Timeline](piDS)
 * Supported Transformations
   * [Pass Through](passthroughTR)
+  * [Dataset Profiling](profileTR)
   * Concat Data Sources
   * SubString
   * Column Transformation
