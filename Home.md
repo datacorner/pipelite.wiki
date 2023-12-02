@@ -17,10 +17,10 @@ The way this solution is built is also totally extensible and enables all develo
 🚀 And provides those transformers  
 ✅ [Pass Through (Ex. just to change the Data Sources names IN-OUT)](passthroughTR)  
 ✅ [Dataset Profiling](profileTR)  
-✅ Concat 2 Data sources  
-✅ Lookup with 2 data sources  
-✅ Substring from a column  
-✅ Changing column names  
-✅ Managing column transformation (by using Jinja)
+✅ [Concat 2 Data sources](concatTR)  
+✅ [Join data sources](joinTR)  
+✅ [SubString](extractstrTR)  
+✅ [Rename Column Name](renamecolTR)  
+✅ [Column Transformation](jinjaTR)  
 
 **This is the beggining and pipelite is designed to be extensible ... So if you have in mind some new good stuff in mind you'd like to add, just join the community ;-)**
