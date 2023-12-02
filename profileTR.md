@@ -13,11 +13,15 @@ It works in a very simple way and can accept many datasets in input. The file ge
 ![](./img/profile.png)
 
 ## Configuration by using the SQL directly in the configuration file
-The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters inclues the following parameters:
+The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters includes the following parameters:
 * **directory**: directory where the file generated will be created
 * **filename**: filename to generate
 * **maxvaluecounts** : Maximum list of values used for the: Top Values, patterns and type detection analysis
 * **output** html or json (rendering file)
+
+**Data sources configuration**
+* **Inputs** : several inputs
+* **Outputs** : 1 output
 
 Configuration example:
 ```

@@ -6,9 +6,11 @@ It works in a very simple way:
 * It accepts many datasets in input.
 * If one dataset is specified in input it must have a corresponding (same order) dataset in output. Said differently the configuration must have the same number of dataset in input and in output.
 ## Configuration by using the SQL directly in the configuration file
-The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters inclues the following parameters:
-* **inputs**: List of dataset ids in an array
-* **outputs** : List of dataset ids in an array
+The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters does not includes specifics parameters.
+
+**Data sources configuration**
+* **Inputs** : several inputs
+* **Outputs** : same number of outputs
 
 Configuration example:
 ```

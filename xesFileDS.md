@@ -6,7 +6,7 @@ The XES standard was developed by the IEEE Task Force on Process Mining and is i
 
 **Please note that this Data Source is readonly (only for extractors)**
 ## Configuration
-The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters inclues the following parameters:
+The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters includes the following parameters:
 * **filename**: file name (without path)
 * **path** : path of the file to read and/or write
 

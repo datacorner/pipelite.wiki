@@ -8,7 +8,7 @@ This Data Source leverages the SAP RFC by querying a SAP Table.
 The RFC SDK (NWRFCSDK) must be installed as well as the [pyrfc package](https://sap.github.io/PyRFC) must be deployed. The needed libraries can be downloaded on the SAP web site or [here](https://github.com/mramachandrappa/sapnwrfcsdk)
 
 ## pipelite configuration
-The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters inclues the following parameters:
+The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters includes the following parameters:
 * **ashost** Host
 * **client** SAP Cllient
 * **sysnr** System Number

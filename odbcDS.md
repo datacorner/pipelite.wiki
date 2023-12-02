@@ -6,7 +6,7 @@ The aim of this Data Source is to gather data from an ODBC Database (like SQL Se
 
 There are two ways to use a query by putting the query directly into the configuration file or by using a separate file:
 ## Configuration by using the SQL directly in the configuration file
-The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters inclues the following parameters:
+The specific configuration (as a Datasource) in the [configuration file](configfile) section parameters includes the following parameters:
 * **connectionstring**: Precise here the ODBC connection String needed to access the database 
 * **query** : SQL Query
 

@@ -23,5 +23,4 @@ The way this solution is built is also totally extensible and enables all develo
 🔃 [Join data sources](joinTR)   
 🔤 [Rename Column Name](renamecolTR)  
 
-
 **This is the beggining and pipelite is designed to be extensible ... So if you have in mind some new good stuff in mind you'd like to add, just join the community ;-)**
