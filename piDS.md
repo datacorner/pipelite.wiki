@@ -5,14 +5,14 @@ Note: Please note that this Data Source is only available on writing mode (it ca
 
 # ABBYY Timeline Configuration 
 
-Before using pipelite to load data into the ABBYY Timeline repository you must configure an entry point from the Timeline console (in the repository in the Details/Data SOurces menu). To do that you must have enough rights to create that new DATA SOURCE into the Repository. This configurations provides a token that will be necessary to use the BPPI API and to get access to the Repository in a writhe mode.
+Before using pipelite to load data into the ABBYY Timeline repository you must configure an entry point from the Timeline console (in the repository in the Details/Data SOurces menu). To do that you must have enough rights to create that new DATA SOURCE into the Repository. This configurations provides a token that will be necessary to use the ABBYY Timeline API and to get access to the Repository in a writhe mode.
 
 These are the steps to follow in this order:
 1) After logging to ABBYY Timeline, click on the Repository button (on the left pane):
 
 ![Repository button](img/repobutton.png)
 
-2) Into the BPPI reposotory navigate and select the DATA SOURCES (menu on the top):
+2) Into the ABBYY Timeline repository navigate and select the DATA SOURCES (menu on the top):
 
 ![Repository button](img/datasources.png)
 
@@ -69,7 +69,7 @@ graph TD;
 * Pipelite gathers the data from the data source and then manage to do some transformations (filtering, format change, etc.)
 * The connection to ABBYY Timeline is done via the Native API interface
 * The data are loaded into a ABBYY Timeline Repository table
-* (Optional) One or several ABBYY Timeline To Do are executed. For example to make some transformations and load the Repository table directly into a BPPI Project
+* (Optional) One or several ABBYY Timeline To Do are executed. For example to make some transformations and load the Repository table directly into a ABBYY Timeline Project
 
-In the example below, the ABBYY Timeline "To Do" executes different BPPI Data operations before loading the result into a BPPI Project:
+In the example below, the ABBYY Timeline "To Do" executes different ABBYY Timeline Data operations before loading the result into a ABBYY Timeline Project:
 ![](img/operations.png)
