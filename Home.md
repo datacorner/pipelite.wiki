@@ -6,7 +6,7 @@ The purpose of this solution is to build and execute Data Pipelines. Nothing new
 
 The way this solution is built is also totally extensible and enables all developers to extend its capabilities by addin new Data connectors and/or data pipelite.transformers.
 
-🚀 Currently this solution provides data access and load from these data sources :  
+### 🚀 Currently this solution provides data access and load from these data sources :  
 📄  [External file (csv)](csvFileDS)  
 📑  [External Excel Spreadsheet (xls, xlsx, xlsm, xlsb, odf, ods and odt) (read only)](excelFileDS) 
 📃  [External XES File (read only)](xesFileDS)  
@@ -14,7 +14,7 @@ The way this solution is built is also totally extensible and enables all develo
 🏢  [SAP Read Table via SAP RFC (Read Only)](sapDS)  
 🎢  [ABBYY Timeline PI(write only in Repository)](piDS)  
 
-🚀 And provides those transformers  
+### 🚀 And provides those transformers  
 🔀 [Pass Through (Ex. just to change the Data Sources names IN-OUT)](passthroughTR)  
 📶 [Dataset Profiling](profileTR)  
 🔂 [Concat 2 Data sources](concatTR)  
