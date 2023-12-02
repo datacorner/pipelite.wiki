@@ -142,3 +142,5 @@ This is the {transformers} configuration needed:
     } ]
 ```
 
+## Examples
+[Many examples can be found in the repository](https://github.com/datacorner/pipelite/tree/main/src/config/pipelines)
