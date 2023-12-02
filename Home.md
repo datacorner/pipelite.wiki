@@ -15,7 +15,8 @@ The way this solution is built is also totally extensible and enables all develo
 ✅  [ABBYY Timeline PI(write only in Repository)](piDS)  
 
 🚀 And provides those transformers  
-✅ [Pass Through (Ex. just to change the Data Sources names IN-OUT)](passthroughTR)
+✅ [Pass Through (Ex. just to change the Data Sources names IN-OUT)](passthroughTR)  
+✅ [Dataset Profiling](profileTR)  
 ✅ Concat 2 Data sources  
 ✅ Lookup with 2 data sources  
 ✅ Substring from a column  
