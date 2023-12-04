@@ -19,6 +19,7 @@
   🆖 [SubString](extractstrTR)  
   🆒 [Column Transformation](jinjaTR)  
   🔃 [Join data sources](joinTR)  
+  🔃 [Lookup](lookupTR)  
   🔤 [Rename Column Name](renamecolTR)  
 
 **Extending pipelite**  

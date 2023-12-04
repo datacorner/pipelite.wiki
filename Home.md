@@ -32,6 +32,7 @@ So in one word ... pipelite is your extensible solution for dynamic data pipelin
 🆖 [SubString](extractstrTR)  
 🆒 [Column Transformation](jinjaTR)  
 🔃 [Join data sources](joinTR)   
+🔃 [Lookup](lookupTR)   
 🔤 [Rename Column Name](renamecolTR)  
 
 **This is the beggining and pipelite is designed to be extensible ... So if you have in mind some new good stuff in mind you'd like to add, just join the community ;-)**
