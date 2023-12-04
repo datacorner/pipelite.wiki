@@ -7,24 +7,24 @@ To understand how pipelite works and/or if you also need to extend its capabilit
 Each Data Pipeline is a simple or complex data flows which gather the data from different sources, makes some needed transformation (optional) to finally load the result into one or several other Data sources. Each pipeline can be very simple like this one:
 ```mermaid
 graph TD;
-    Access-to-the-Data-Source-1-->Read-the-dataset-1;
-    Read-the-dataset-1-->Transform-dataset-1;
-    Transform-dataset-1-->Access-to-the-Data-Source-2;
-    Access-to-the-Data-Source-2-->Write-to-the-Data-Source-2;
+    id1[Access to the Data Source 1]-->id2[Read the dataset 1];
+    id2[Read the dataset 1]-->id3[Transform dataset 1];
+    id3[Transform dataset 1]-->id4[Access to the Data Source 2];
+    id4[Access to the Data Source 2]-->id5[Write to the Data Source 2];
 ```
 Or by connecting to several Data sources and using multiples transformations you can also build more complex pipelines like this one:
 ```mermaid
 graph TD;
-    Access-to-the-Data-Source-1-->Read-the-dataset-1;
-    Access-to-the-Data-Source-2-->Read-the-dataset-2;
-    Read-the-dataset-1-->Transform-dataset-1;
-    Read-the-dataset-2-->Transform-dataset-1;
-    Read-the-dataset-2-->Transform-dataset-2;
-    Transform-dataset-1-->Access-to-the-Data-Source-3;
-    Transform-dataset-1-->Access-to-the-Data-Source-4;
-    Transform-dataset-2-->Access-to-the-Data-Source-4;
-    Access-to-the-Data-Source-3-->Write-to-the-Data-Source-3;
-    Access-to-the-Data-Source-4-->Write-to-the-Data-Source-4;
+    id1[Access to the Data Source 1]-->id2[Read the dataset 1];
+    id3[Access to the Data Source-2]-->id4[Read the dataset 2];
+    id2[Read the dataset 1]-->id5[Transform dataset 1];
+    id4[Read the dataset 2]-->id6[Transform dataset 2];
+    id6[Transform dataset 2]-->id13[Join or Aggregate Dataset];
+    id5[Transform dataset 1]-->id13[Join or Aggregate Dataset];
+    id5[Transform dataset 1]-->id12[Write to the Data Source 3];
+    id13[Join or Aggregate Dataset]-->id14[Access to the Data Source 3];
+    id14[Access to the Data Source 3]-->id15[Write to the Data Source 4];
+
 ```
 ### Some Pipeline rules in pipelite
 Pipelite leverages the data pipeline function we just saw in introduction. That said, to perform a data pipeline these are some rules to keep in mind when configuring the Data Pipeline with pipelite:
